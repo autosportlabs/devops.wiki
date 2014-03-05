@@ -27,8 +27,14 @@ to
 
 ## race-capture.com
 
+### copy data
+
 `rsync -avz -e 'ssh -i /root/.ssh/rsync_dsa' $SRC_PATH/ $DEST_HOST:$DEST_PATH/`
 
 1. `rsync` `/var/lib/docker_container_data` from the old instance to the new one
 2. `rsync` `/var/lib/carbon` from the old instance to the new one
 3. `rsync` `/var/lib/graphite-web/` from the old instance to the new one
+
+### update Jenkins
+
+Modify `puppet-apply` job to reference new instance id.
