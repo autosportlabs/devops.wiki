@@ -31,3 +31,4 @@ to
 
 1. `rsync` `/var/lib/docker_container_data` from the old instance to the new one
 2. `rsync` `/var/lib/carbon` from the old instance to the new one
+3. `rsync` `/var/lib/graphite-web/` from the old instance to the new one
