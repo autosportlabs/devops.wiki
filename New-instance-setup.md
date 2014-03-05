@@ -23,3 +23,11 @@ to
 12. Create an `/etc/fstab` entry for it and mount it at `/var/lib/docker_container_data`  
 `LABEL=docker_data /var/lib/docker_container_data ext4 defaults 0 2`
 13. `mount /var/lib/docker_container_data`
+14. create an ssh key as root on the old instance and ensure root on the new instance can log in.  this will be used to transfer the data across.
+
+## race-capture.com
+
+`rsync -avz -e 'ssh -i /root/.ssh/rsync_dsa' $SRC_PATH/ $DEST_HOST:$DEST_PATH/`
+
+1. `rsync` `/var/lib/docker_container_data` from the old instance to the new one
+2. `rsync` `/var/lib/carbon` from the old instance to the new one
