@@ -1,4 +1,4 @@
-Jenkins is a decrepit dinosaur and needs to take out back and shot.  Every [release](http://jenkins-ci.org/changelog) fixes two bugs it introduced in the last build and adds three more.  It is CI-hostile in just about every way imaginable.  Upgrade at your own risk.
+Jenkins is a decrepit dinosaur and Mother Nature just needs to get on with the extinction thing already.  Every [release](http://jenkins-ci.org/changelog) fixes two bugs it introduced in the last build and adds three more.  It is CI-hostile in just about every way imaginable.  Upgrade at your own risk.
 
 Initial installation is done with Puppet.  The main Jenkins version is pinned via hiera, but plugins are not.  
 
